@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>1235회차 로또 이벤트 & 초정밀 분석</title>
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            font-family: 'Noto Sans KR', sans-serif;
+        }
+
+        body {
+            background-color: #f4f6f9;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            padding: 10px;
+        }
+
+        .container {
+            max-width: 500px;
+            width: 100%;
+            background: #ffffff;
+            border-radius: 16px;
+            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+            overflow: hidden;
+            text-align: center;
+        }
+
+        .header {
+            background: linear-gradient(135deg, #1e3c72 0%, #2a5298 100%);
+            color: #ffffff;
+            padding: 20px 15px;
+        }
+
+        .header h1 {
+            font-size: 22px;
+            font-weight: 700;
+            margin-bottom: 5px;
+        }
+
+        .header p {
+            font-size: 14px;
+            opacity: 0.9;
+        }
+
+        .image-container img {
+            width: 100%;
+            height: auto;
+            display: block;
+        }
+
+        .content {
+            padding: 20px 15px;
+        }
+
+        .notice-box {
+            background-color: #fff8e1;
+            border-left: 4px solid #ffb300;
+            padding: 15px;
+            border-radius: 8px;
+            text-align: left;
+            margin-bottom: 20px;
+            font-size: 14px;
+            line-height: 1.6;
+            color: #333;
+        }
+
+        .btn-group {
+            display: flex;
+            flex-direction: column;
+            gap: 12px;
+        }
+
+        .btn {
+            display: block;
+            width: 100%;
+            padding: 15px;
+            border-radius: 10px;
+            font-size: 16px;
+            font-weight: bold;
+            text-decoration: none;
+            color: #fff;
+            transition: transform 0.2s, opacity 0.2s;
+            border: none;
+            cursor: pointer;
+        }
+
+        .btn:active {
+            transform: scale(0.98);
+        }
+
+        .btn-kakao {
+            background-color: #FEE500;
+            color: #000000;
+        }
+
+        .btn-youtube {
+            background-color: #FF0000;
+            color: #ffffff;
+        }
+
+        .btn-comment {
+            background-color: #25D366;
+            color: #ffffff;
+        }
+
+        .footer {
+            padding: 15px;
+            font-size: 12px;
+            color: #888;
+            border-top: 1px solid #eee;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <!-- 상단 헤더 -->
+        <div class="header">
+            <h1>🍀 1235회차 로또 특별 이벤트</h1>
+            <p>번호 맞추고 선물 받아가세요!</p>
+        </div>
+
+        <!-- 이미지 영역 (원하는 이미지 주소로 변경 가능) -->
+        <div class="image-container">
+            <img src="https://via.placeholder.com/600x400/1e3c72/ffffff?text=1235회차+로또+이벤트+이미지" alt="로또 이벤트">
+        </div>
+
+        <!-- 안내 문구 영역 -->
+        <div class="content">
+            <div class="notice-box">
+                📌 <strong>이벤트 참여 방법</strong><br>
+                1. 게시물 <strong>[좋아요]</strong>와 <strong>[구독]</strong> 누르기<br>
+                2. 댓글에 <strong>1~45번 사이 숫자 입력</strong>하기<br>
+                3. 추첨 결과 번호와 일치 시 소정의 선물 증정! (중복 불가)
+            </div>
+
+            <!-- 버튼 영역 -->
+            <div class="btn-group">
+                <a href="https://pf.kakao.com/" target="_blank" class="btn btn-kakao">
+                    💬 카카오톡으로 번호 추가 받기
+                </a>
+                <a href="https://youtube.com/" target="_blank" class="btn btn-youtube">
+                    ▶️ 구독 & 좋아요 누르러 가기
+                </a>
+            </div>
+        </div>
+
+        <!-- 하단 정보 -->
+        <div class="footer">
+            © 2026 로또 초정밀 분석 팀. All rights reserved.
+        </div>
+    </div>
+
+</body>
+</html>
